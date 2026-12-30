@@ -28,7 +28,7 @@ public class BankingSystem {
                 transactions.add("Deposited: Ksh" + amount);
                 }
                 else{
-                    System.out.println("Invalid input");
+                    System.out.println("Invalid input or insuficient funds");
                 }
             } else if (choice == 3) {
                 System.out.print("Enter amount to withdraw ");
